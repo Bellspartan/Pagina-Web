@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8">
+    <title>Empresa Corporativa XYZ</title>
+
+    <!-- ESTILOS CSS -->
+    <style>
+
+        /* --- ANIMACIONES GENERALES --- */
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        @keyframes fadeInHeader {
+            from { opacity: 0; transform: translateY(-20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+
+        /* --- ESTILO GENERAL --- */
+        body {
+            font-family: Arial, Helvetica, sans-serif;
+            margin: 0;
+            background-color: #f4f4f4;
+
+        }
+
+        h1 h2 {
+            color: #003366
+        }
+
+        p, li, label {
+            color: #333
+        }
+
+        /* --- HEADER ---*/
+        header {
+            background-color: #003366;
+            color: white;
+            padding: 20px;
+            animation: fadeInHeader 1.2s ease;
+        }
+
+        header h1 {
+            margin: 0;
+        }
+
+        nav ul {
+            list-style: none;
+            padding: 0;
+            margin-top: 10px;
+            display: flex;
+            gap: 20px;
+        }
+
+        /* Efecto hover elegante */
+        nav a {
+            color: white;
+            text-decoration: none;
+            font-weight: bold;
+            position: relative;
+        }
+
+        nav a::after {
+            content: "";
+            position: absolute;
+            width: 0;
+            height: 2px;
+            background: white;
+            bottom: -3px;
+            left: 0;
+            transition: 0.3s;
+        }
+
+        nav a:hover::after {
+            width: 100%;
+        }
+
+        /* --- SECCIONES ---*/
+        section{
+            background: white;
+            padding: 40px;
+            margin: 20px;
+            border-radius: 10px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+
+            /* Animacion al cargar */
+            animation: fadeIn 1s ease forwards;
+            opacity: 0;
+        }
+
+        /* Delay automatico para que se animen unas tras otras */
+        #nosotros { animation-delay: 0.2s; }
+        #servicios { animation-delay: 0.4; }
+        #clientes { animation-delay: 0.6; }
+        #contacto { animation-delay: 0.8;}
+
+        /* --- EFECTO HOVER DE TARJETAS ---*/
+        section:hover {
+            transform: translateY(-5px);
+            transition: 0.3s;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+        }
+        
+
+        /* --- FORMULARIO ---*/
+        form input,
+        form textarea {
+            width: 100%;
+            padding: 10px;
+            border: 1px solid #ccc;
+            border-radius: 8px;
+        }
+
+        form button {
+            background-color: #003366;
+            color: white;
+            padding: 12px 20px;
+            border: none;
+            border-radius: 8px;
+            cursor: pointer;
+            margin-top: 10px;
+            font-size: 16px;
+
+            /* transicion suave*/
+            transition: background 0.3s, transform 0.2s;
+        }
+
+        form button:hover{
+            background-color: #0055aa;
+            transform: scale(1.05);
+        }
+
+        /* --- FOOTER --- */
+        footer {
+            background-color: #003366;
+            color: white;
+            text-align: center;
+            padding: 15px;
+            margin-top: 30px;
+            animation: fadeInHeader 1.2s ease;
+        }
+
+    </style> 
+  </head>
+  <body>
+
+    <!-- ENCABEZADO PRINCIPAL -->
+    <header>
+        <!-- Logo de la empresa y nombre -->
+        <img src="C:\Users\Jesus\Desktop\WEBIFY\img\WEBIFY.png" alt="Logo de mi empresa" width="100">
+        <h1>WEBIFY</h1>
+        <!-- Menú de navegacion -->
+        <nav>
+            <ul>
+                <li><a href="#nosotros">Nosotros</a></li>
+                <li><a href="#servicios">Servicios</a></li>
+                <li><a href="#clientes">Clientes</a></li>
+                <li><a href="#contacto">Contacto</a></li>
+            </ul>
+        </nav>  
+    </header> 
+
+    <!-- SECCION NOSOTROS -->
+    <section id="nosotros">
+        <h2>Sobre Nosotros</h2>
+        <p>
+            Somos una empresa dedicada a ofrecer soluciones Corporativas
+            innovaciones a clientes nacionales e internacionales.
+            Nuestro compromiso es brindar calidad, seguridad y confianza.
+        </p>
+    </section>
+    
+    <!-- SECCION SERVICIOS -->
+    <section id="servicios">
+        <h2>Servicios</h2>
+        <ul>
+            <li>Consultoria empresarial</li>
+            <li>Trnasformacion digital</li>
+            <li>Gestion de proyectos</li>
+            <li>Asesoria financiera</li>
+        </ul>
+    </section>
+    
+    <!-- SECCION CLIENTES -->
+    <section id="clientes">
+        <h2>Nuestros Clientes</h2>
+        <p>
+            Estas son algunas empresas que han confiado en nosotros:
+        </p>
+        <ul>
+            <li>Empresa Alfa</li>
+            <li>Compañia Beta</li>
+            <li>Grupo Delta</li>
+            <li>Corporacion Omega</li>
+        </ul>
+    </section>
+    
+    <!-- SECCIÓN CONTACTO -->
+    <section id="contacto">
+        <h2>Contacto</h2>
+        <p>Si deseas mas informacion, puedes contactarnos:</p>
+
+        <!-- Formulario -->
+        <form>
+            <label>Nombre:</label><br>
+            <input type="text" name="nombre"><br><br>
+
+            <label>Email:</label><br>
+            <input type="email" name="email"><br><br>
+
+            <label>Mensaje:</label><br>
+            <textarea name="mensaje" rows="5"></textarea><br><br>
+
+            <button type="submit">Enviar</button>
+        </form> 
+    </section>
+    
+    <!-- PIE DE PAGINA -->
+    <footer>
+        <p> 2025 Corporativo WEBIFY - Todos los derechos reservados</p>
+    </footer> 
+
+  </body>  
+</html>
